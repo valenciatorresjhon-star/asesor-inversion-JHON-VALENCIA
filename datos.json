@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-02T17:16:11Z",
+  "actualizado": "2026-12-03T21:22:30Z",
   "fuente": "Yahoo Finance (yfinance); rentabilidades con precio ajustado por dividendos",
   "trm": {
-    "valor": 3492.55,
-    "fecha": "2026-12-02"
+    "valor": 3528.99,
+    "fecha": "2026-12-03"
   },
   "acciones": [
     {
@@ -12,14 +12,14 @@
       "nemotecnico": "ECOPETROL",
       "sector": "Petróleo y gas",
       "moneda": "COP",
-      "precio": 2400.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -0.83,
-      "rent_1a_pct": 33.23,
-      "rent_anual_3a_pct": 11.31,
-      "volatilidad_anual_pct": 42.76,
+      "precio": 2295.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -2.96,
+      "rent_1a_pct": 33.77,
+      "rent_anual_3a_pct": 9.65,
+      "volatilidad_anual_pct": 42.64,
       "caida_maxima_1a_pct": -21.14,
-      "dividendo_rend_pct": 5.04,
+      "dividendo_rend_pct": 5.27,
       "historico": [
         {
           "mes": "2023-12",
@@ -167,7 +167,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 2400.0
+          "cierre": 2295.0
         }
       ]
     },
@@ -177,14 +177,14 @@
       "nemotecnico": "PFCIBEST",
       "sector": "Financiero",
       "moneda": "COP",
-      "precio": 71800.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -1.7,
-      "rent_1a_pct": 24.93,
-      "rent_anual_3a_pct": 51.15,
-      "volatilidad_anual_pct": 34.95,
+      "precio": 69720.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -2.49,
+      "rent_1a_pct": 31.85,
+      "rent_anual_3a_pct": 49.62,
+      "volatilidad_anual_pct": 34.01,
       "caida_maxima_1a_pct": -21.85,
-      "dividendo_rend_pct": 6.48,
+      "dividendo_rend_pct": 6.68,
       "historico": [
         {
           "mes": "2023-12",
@@ -332,7 +332,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 71800.0
+          "cierre": 69720.0
         }
       ]
     },
@@ -342,14 +342,14 @@
       "nemotecnico": "CIBEST",
       "sector": "Financiero",
       "moneda": "COP",
-      "precio": 86000.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -1.71,
-      "rent_1a_pct": 33.47,
-      "rent_anual_3a_pct": 51.61,
-      "volatilidad_anual_pct": 39.5,
+      "precio": 85000.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -1.16,
+      "rent_1a_pct": 37.21,
+      "rent_anual_3a_pct": 50.96,
+      "volatilidad_anual_pct": 39.31,
       "caida_maxima_1a_pct": -25.56,
-      "dividendo_rend_pct": 5.41,
+      "dividendo_rend_pct": 5.48,
       "historico": [
         {
           "mes": "2023-12",
@@ -497,7 +497,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 86000.0
+          "cierre": 85000.0
         }
       ]
     },
@@ -507,14 +507,14 @@
       "nemotecnico": "ISA",
       "sector": "Energía e infraestructura",
       "moneda": "COP",
-      "precio": 26800.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -1.47,
-      "rent_1a_pct": 7.05,
-      "rent_anual_3a_pct": 28.52,
-      "volatilidad_anual_pct": 43.51,
+      "precio": 25940.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": 0.54,
+      "rent_1a_pct": 2.66,
+      "rent_anual_3a_pct": 27.1,
+      "volatilidad_anual_pct": 43.81,
       "caida_maxima_1a_pct": -30.75,
-      "dividendo_rend_pct": 2.7,
+      "dividendo_rend_pct": 2.79,
       "historico": [
         {
           "mes": "2023-12",
@@ -662,7 +662,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 26800.0
+          "cierre": 25940.0
         }
       ]
     },
@@ -672,14 +672,14 @@
       "nemotecnico": "EXITO",
       "sector": "Comercio",
       "moneda": "COP",
-      "precio": 4830.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -0.62,
-      "rent_1a_pct": 7.86,
-      "rent_anual_3a_pct": 13.15,
-      "volatilidad_anual_pct": 47.31,
+      "precio": 4570.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -2.77,
+      "rent_1a_pct": 26.33,
+      "rent_anual_3a_pct": 11.07,
+      "volatilidad_anual_pct": 42.23,
       "caida_maxima_1a_pct": -28.71,
-      "dividendo_rend_pct": 2.21,
+      "dividendo_rend_pct": 2.33,
       "historico": [
         {
           "mes": "2023-12",
@@ -827,7 +827,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 4830.0
+          "cierre": 4570.0
         }
       ]
     },
@@ -837,14 +837,14 @@
       "nemotecnico": "PFAVAL",
       "sector": "Financiero",
       "moneda": "COP",
-      "precio": 621.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -0.32,
-      "rent_1a_pct": -17.63,
-      "rent_anual_3a_pct": 18.71,
-      "volatilidad_anual_pct": 46.27,
+      "precio": 601.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": 0.0,
+      "rent_1a_pct": -21.87,
+      "rent_anual_3a_pct": 17.4,
+      "volatilidad_anual_pct": 46.36,
       "caida_maxima_1a_pct": -36.23,
-      "dividendo_rend_pct": 4.95,
+      "dividendo_rend_pct": 5.12,
       "historico": [
         {
           "mes": "2023-12",
@@ -992,7 +992,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 621.0
+          "cierre": 601.0
         }
       ]
     },
@@ -1002,14 +1002,14 @@
       "nemotecnico": "CELSIA",
       "sector": "Energía",
       "moneda": "COP",
-      "precio": 4010.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": 1.65,
-      "rent_1a_pct": -15.6,
-      "rent_anual_3a_pct": 24.37,
-      "volatilidad_anual_pct": 36.13,
+      "precio": 3880.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -1.65,
+      "rent_1a_pct": -17.67,
+      "rent_anual_3a_pct": 22.98,
+      "volatilidad_anual_pct": 36.11,
       "caida_maxima_1a_pct": -30.73,
-      "dividendo_rend_pct": 6.36,
+      "dividendo_rend_pct": 6.57,
       "historico": [
         {
           "mes": "2023-12",
@@ -1157,7 +1157,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 4010.0
+          "cierre": 3880.0
         }
       ]
     },
@@ -1167,14 +1167,14 @@
       "nemotecnico": "GEB",
       "sector": "Energía",
       "moneda": "COP",
-      "precio": 2750.0,
-      "fecha": "2026-12-02",
-      "variacion_dia_pct": -1.61,
-      "rent_1a_pct": -9.48,
-      "rent_anual_3a_pct": 23.01,
-      "volatilidad_anual_pct": 28.11,
+      "precio": 2635.0,
+      "fecha": "2026-12-03",
+      "variacion_dia_pct": -2.41,
+      "rent_1a_pct": -11.74,
+      "rent_anual_3a_pct": 21.25,
+      "volatilidad_anual_pct": 28.33,
       "caida_maxima_1a_pct": -20.03,
-      "dividendo_rend_pct": 9.8,
+      "dividendo_rend_pct": 10.23,
       "historico": [
         {
           "mes": "2023-12",
@@ -1322,7 +1322,7 @@
         },
         {
           "mes": "2026-12",
-          "cierre": 2750.0
+          "cierre": 2635.0
         }
       ]
     }
